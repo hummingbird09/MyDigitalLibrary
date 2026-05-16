@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="side-bar">
+        <h1 style="color: #faecc3">Library</h1>
+
+        <h3 style="color: #faecc3">ADD NEW BOOK</h3>
+
+        <div class="book-value">
+          <i class="fas fa-book"></i>
+          <input type="text" id="Book-Title" placeholder="Book Title" />
+          <i class="fas fa-user-tie"></i
+          ><input type="text" id="Author" placeholder="Author" />
+          <select id="status">
+            <option value="Plan to read">🔵Status: Plan to read</option>
+            <option value="reading">🟡Status: Currently Reading</option>
+            <option value="finished">🟢Status: Finished</option>
+            <option value="did not finish">🔴Status: Did Not Finish</option>
+          </select>
+
+          <button id="submit-btn">Add Book</button>
+        </div>
+      </div>
+      <div class="book-display">
+        <nav>
+          <h3 style="color: #336659">My Personal Collection</h3>
+
+          <input type="search" placeholder="🔎" />
+        </nav>
+
+        <div class="cards"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
